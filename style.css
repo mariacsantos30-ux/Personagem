@@ -1,0 +1,85 @@
+.Container{
+     display: flex;
+    width: 392px;
+    padding: 33px 40px 40px 40px;
+    flex-direction: column;
+    gap: 24px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #1F1F1F;
+    height: 800px;
+    margin: 200px auto;
+}
+
+h1{
+    color: cornflowerblue;
+}
+
+.Nível{
+    background-color: cornflowerblue;
+    color: aliceblue;
+    width:100px;
+    height: 27px;
+    text-align: center;
+    margin-left: auto;
+    margin-top: -50px;
+    border-radius: 5px;
+}
+
+.Linha{
+    background-color: rgb(18, 76, 185);
+    height: 3px;
+    width: auto;
+}
+
+h3{
+    color: aliceblue;
+}
+
+.BarraTras{
+    background-color: rgb(211, 235, 233);
+    height: 50px; 
+    width: 400PX;
+    border-radius: 55px;
+}
+
+.BarraFrente{
+    background-color: rgb(18, 76, 185);
+    width: 200px;
+    height:50px;
+    border-radius: 55px;
+}
+
+.Dano{
+    justify-content: center;
+    width: auto;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.Botao{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     width: 200;
+    height: 50px;
+    border-radius: 10px;
+}
+.Curar{
+     width: 200px;
+    height: 50px;
+    border-radius: 10px
+}
+
+.SubirNível{
+     width: 200px;
+    height: 50px;
+    border-radius: 10px
+}
+
+ul{
+    color: aliceblue;
+}
+button:hover{
+    background-color: rgb(18, 76, 185);
+}
